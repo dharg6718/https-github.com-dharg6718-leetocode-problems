@@ -49,6 +49,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0149-max-points-on-a-line](https://github.com/dharg6718/https-github.com-dharg6718-leetocode-problems/tree/master/0149-max-points-on-a-line) |
 | [0525-contiguous-array](https://github.com/dharg6718/https-github.com-dharg6718-leetocode-problems/tree/master/0525-contiguous-array) |
 | [0567-permutation-in-string](https://github.com/dharg6718/https-github.com-dharg6718-leetocode-problems/tree/master/0567-permutation-in-string) |
+| [1202-smallest-string-with-swaps](https://github.com/dharg6718/https-github.com-dharg6718-leetocode-problems/tree/master/1202-smallest-string-with-swaps) |
 | [1331-rank-transform-of-an-array](https://github.com/dharg6718/https-github.com-dharg6718-leetocode-problems/tree/master/1331-rank-transform-of-an-array) |
 | [1357-apply-discount-every-n-orders](https://github.com/dharg6718/https-github.com-dharg6718-leetocode-problems/tree/master/1357-apply-discount-every-n-orders) |
 | [1386-cinema-seat-allocation](https://github.com/dharg6718/https-github.com-dharg6718-leetocode-problems/tree/master/1386-cinema-seat-allocation) |
@@ -84,6 +85,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1021-remove-outermost-parentheses](https://github.com/dharg6718/https-github.com-dharg6718-leetocode-problems/tree/master/1021-remove-outermost-parentheses) |
 | [1111-maximum-nesting-depth-of-two-valid-parentheses-strings](https://github.com/dharg6718/https-github.com-dharg6718-leetocode-problems/tree/master/1111-maximum-nesting-depth-of-two-valid-parentheses-strings) |
 | [1190-reverse-substrings-between-each-pair-of-parentheses](https://github.com/dharg6718/https-github.com-dharg6718-leetocode-problems/tree/master/1190-reverse-substrings-between-each-pair-of-parentheses) |
+| [1202-smallest-string-with-swaps](https://github.com/dharg6718/https-github.com-dharg6718-leetocode-problems/tree/master/1202-smallest-string-with-swaps) |
 | [1392-longest-happy-prefix](https://github.com/dharg6718/https-github.com-dharg6718-leetocode-problems/tree/master/1392-longest-happy-prefix) |
 | [1520-maximum-number-of-non-overlapping-substrings](https://github.com/dharg6718/https-github.com-dharg6718-leetocode-problems/tree/master/1520-maximum-number-of-non-overlapping-substrings) |
 | [1541-minimum-insertions-to-balance-a-parentheses-string](https://github.com/dharg6718/https-github.com-dharg6718-leetocode-problems/tree/master/1541-minimum-insertions-to-balance-a-parentheses-string) |
@@ -170,6 +172,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0581-shortest-unsorted-continuous-subarray](https://github.com/dharg6718/https-github.com-dharg6718-leetocode-problems/tree/master/0581-shortest-unsorted-continuous-subarray) |
 | [0628-maximum-product-of-three-numbers](https://github.com/dharg6718/https-github.com-dharg6718-leetocode-problems/tree/master/0628-maximum-product-of-three-numbers) |
 | [0912-sort-an-array](https://github.com/dharg6718/https-github.com-dharg6718-leetocode-problems/tree/master/0912-sort-an-array) |
+| [1202-smallest-string-with-swaps](https://github.com/dharg6718/https-github.com-dharg6718-leetocode-problems/tree/master/1202-smallest-string-with-swaps) |
 | [1331-rank-transform-of-an-array](https://github.com/dharg6718/https-github.com-dharg6718-leetocode-problems/tree/master/1331-rank-transform-of-an-array) |
 | [1464-maximum-product-of-two-elements-in-an-array](https://github.com/dharg6718/https-github.com-dharg6718-leetocode-problems/tree/master/1464-maximum-product-of-two-elements-in-an-array) |
 | [1520-maximum-number-of-non-overlapping-substrings](https://github.com/dharg6718/https-github.com-dharg6718-leetocode-problems/tree/master/1520-maximum-number-of-non-overlapping-substrings) |
@@ -207,6 +210,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0877-stone-game](https://github.com/dharg6718/https-github.com-dharg6718-leetocode-problems/tree/master/0877-stone-game) |
 | [0912-sort-an-array](https://github.com/dharg6718/https-github.com-dharg6718-leetocode-problems/tree/master/0912-sort-an-array) |
 | [1140-stone-game-ii](https://github.com/dharg6718/https-github.com-dharg6718-leetocode-problems/tree/master/1140-stone-game-ii) |
+| [1202-smallest-string-with-swaps](https://github.com/dharg6718/https-github.com-dharg6718-leetocode-problems/tree/master/1202-smallest-string-with-swaps) |
 | [1331-rank-transform-of-an-array](https://github.com/dharg6718/https-github.com-dharg6718-leetocode-problems/tree/master/1331-rank-transform-of-an-array) |
 | [1357-apply-discount-every-n-orders](https://github.com/dharg6718/https-github.com-dharg6718-leetocode-problems/tree/master/1357-apply-discount-every-n-orders) |
 | [1386-cinema-seat-allocation](https://github.com/dharg6718/https-github.com-dharg6718-leetocode-problems/tree/master/1386-cinema-seat-allocation) |
@@ -262,6 +266,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Union-Find
 |  |
 | ------- |
+| [1202-smallest-string-with-swaps](https://github.com/dharg6718/https-github.com-dharg6718-leetocode-problems/tree/master/1202-smallest-string-with-swaps) |
 | [2685-count-the-number-of-complete-components](https://github.com/dharg6718/https-github.com-dharg6718-leetocode-problems/tree/master/2685-count-the-number-of-complete-components) |
 | [2948-make-lexicographically-smallest-array-by-swapping-elements](https://github.com/dharg6718/https-github.com-dharg6718-leetocode-problems/tree/master/2948-make-lexicographically-smallest-array-by-swapping-elements) |
 | [3532-path-existence-queries-in-a-graph-i](https://github.com/dharg6718/https-github.com-dharg6718-leetocode-problems/tree/master/3532-path-existence-queries-in-a-graph-i) |
@@ -333,12 +338,14 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0104-maximum-depth-of-binary-tree](https://github.com/dharg6718/https-github.com-dharg6718-leetocode-problems/tree/master/0104-maximum-depth-of-binary-tree) |
 | [0543-diameter-of-binary-tree](https://github.com/dharg6718/https-github.com-dharg6718-leetocode-problems/tree/master/0543-diameter-of-binary-tree) |
+| [1202-smallest-string-with-swaps](https://github.com/dharg6718/https-github.com-dharg6718-leetocode-problems/tree/master/1202-smallest-string-with-swaps) |
 | [2685-count-the-number-of-complete-components](https://github.com/dharg6718/https-github.com-dharg6718-leetocode-problems/tree/master/2685-count-the-number-of-complete-components) |
 | [3310-remove-methods-from-project](https://github.com/dharg6718/https-github.com-dharg6718-leetocode-problems/tree/master/3310-remove-methods-from-project) |
 ## Breadth-First Search
 |  |
 | ------- |
 | [0104-maximum-depth-of-binary-tree](https://github.com/dharg6718/https-github.com-dharg6718-leetocode-problems/tree/master/0104-maximum-depth-of-binary-tree) |
+| [1202-smallest-string-with-swaps](https://github.com/dharg6718/https-github.com-dharg6718-leetocode-problems/tree/master/1202-smallest-string-with-swaps) |
 | [2685-count-the-number-of-complete-components](https://github.com/dharg6718/https-github.com-dharg6718-leetocode-problems/tree/master/2685-count-the-number-of-complete-components) |
 | [3310-remove-methods-from-project](https://github.com/dharg6718/https-github.com-dharg6718-leetocode-problems/tree/master/3310-remove-methods-from-project) |
 | [3568-minimum-moves-to-clean-the-classroom](https://github.com/dharg6718/https-github.com-dharg6718-leetocode-problems/tree/master/3568-minimum-moves-to-clean-the-classroom) |
